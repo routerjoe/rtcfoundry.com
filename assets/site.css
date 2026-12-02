@@ -1,0 +1,114 @@
+/* rtcfoundry.com — one stylesheet for all three pages.
+   No scripts, no cookies, no outside requests: fonts and art are served from this site. */
+
+@font-face {
+  font-family: "Rubik";
+  src: url("fonts/rubik-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-400-700.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --navy: #14213d;
+  --slate: #4a5a75;
+  --grass: #5fb54c;
+  --grass-dark: #55a844;
+  --yellow: #ffd21f;
+  --red: #c8102e;
+  --chalk: #ffffff;
+  --mist: #e9eef3;
+  --link: #1f6b14;
+  --display: "Rubik", "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --text: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--navy);
+  background: var(--chalk);
+}
+
+a { color: var(--link); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--navy); }
+a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+.column { max-width: 42rem; }
+
+/* Top bar */
+.top { border-bottom: 4px solid var(--navy); background: var(--chalk); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.studio { display: flex; align-items: center; gap: 0.625rem; font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: 0.01em; color: var(--navy); text-decoration: none; }
+.studio img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+.top nav { display: flex; gap: 1.25rem; }
+.top nav a { font-weight: 600; color: var(--navy); text-decoration: none; padding: 0.25rem 0; border-bottom: 3px solid transparent; }
+.top nav a:hover, .top nav a[aria-current="page"] { border-bottom-color: var(--yellow); }
+
+/* Mown-grass band, the same stripes as the game's field */
+.grass {
+  background-color: var(--grass);
+  background-image: repeating-linear-gradient(108deg, var(--grass) 0 90px, var(--grass-dark) 90px 180px);
+  border-bottom: 4px solid var(--navy);
+}
+
+.hero { padding: 3.5rem 0 3rem; text-align: center; }
+.hero h1 { margin: 0; }
+.hero h1 img { display: block; width: min(100%, 760px); height: auto; margin: 0 auto; }
+.hero p { margin: 1.5rem auto 0; max-width: 40rem; font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.25; color: var(--navy); }
+
+.band { padding: 1.75rem 0; }
+.band h1 { margin: 0; font-family: var(--display); font-weight: 800; font-size: 2.5rem; line-height: 1.1; color: var(--chalk); -webkit-text-stroke: 8px var(--navy); paint-order: stroke fill; letter-spacing: 0.01em; }
+
+main { padding: 3rem 0 4rem; }
+
+h2 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.2; margin: 2.75rem 0 0.75rem; }
+h3 { font-size: 1.0625rem; font-weight: 700; line-height: 1.35; margin: 1.75rem 0 0.25rem; }
+main > .wrap > :first-child, .column > :first-child, .two > div > :first-child { margin-top: 0; }
+main > .wrap + .wrap { margin-top: 3rem; }
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+li { margin: 0.25rem 0; }
+li::marker { color: var(--grass-dark); }
+.note { color: var(--slate); }
+
+/* A card drawn the way the game draws its cards: navy outline, hard shadow */
+.card { background: var(--chalk); border: 3px solid var(--navy); border-radius: 14px; box-shadow: 6px 6px 0 var(--mist); padding: 1.25rem 1.5rem; margin: 1.5rem 0 2rem; }
+.card > :last-child { margin-bottom: 0; }
+.card h2 { margin-top: 0; font-size: 1.25rem; }
+
+.two { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+.two .card { margin-top: 0; }
+
+.platforms { list-style: none; padding: 0; margin: 0 0 1rem; }
+.platforms li { display: flex; gap: 0.75rem; align-items: baseline; padding: 0.5rem 0; border-top: 2px solid var(--mist); }
+.platforms li:first-child { border-top: 0; padding-top: 0; }
+.platforms strong { min-width: 5.5rem; }
+
+footer { border-top: 4px solid var(--navy); background: var(--mist); padding: 1.5rem 0 2rem; font-size: 0.9375rem; color: var(--slate); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+footer p { margin: 0; }
+
+@media (max-width: 720px) {
+  .two { grid-template-columns: 1fr; gap: 2rem; }
+  .hero { padding: 2.25rem 0 2rem; }
+  .hero p { font-size: 1.25rem; }
+  .band h1 { font-size: 2rem; -webkit-text-stroke-width: 6px; }
+  .top nav { gap: 1rem; }
+  main { padding: 2rem 0 3rem; }
+}

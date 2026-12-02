@@ -3,107 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — RTC Foundry</title>
-  <meta name="description" content="Support and contact information for RTC Foundry apps including Road to Commit Softball.">
-  <style>
-    :root {
-      --fg: #1a1a1a;
-      --fg-muted: #666;
-      --accent: #2c5530;
-      --bg: #fafafa;
-    }
-    * { box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--fg);
-      background: var(--bg);
-      margin: 0;
-      line-height: 1.65;
-    }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem;
-    }
-    .breadcrumb {
-      font-size: 0.9rem;
-      color: var(--fg-muted);
-      margin-bottom: 1.5rem;
-    }
-    .breadcrumb a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    h1 {
-      font-size: 2rem;
-      margin: 0 0 0.5rem;
-      letter-spacing: -0.02em;
-    }
-    h2 {
-      font-size: 1.2rem;
-      margin: 2rem 0 0.5rem;
-    }
-    h3 {
-      font-size: 1rem;
-      margin: 1.25rem 0 0.25rem;
-    }
-    p { margin: 0.5rem 0; }
-    a { color: var(--accent); }
-    .contact-box {
-      background: white;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      padding: 1.25rem 1.5rem;
-      margin: 1.5rem 0;
-    }
-    footer {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid #ddd;
-      color: var(--fg-muted);
-      font-size: 0.9rem;
-    }
-  </style>
+  <title>Support: RTC Foundry</title>
+  <meta name="description" content="Help and contact information for Road to Commit Softball.">
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-icon-180.png">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <main>
-    <p class="breadcrumb"><a href="/">RTC Foundry</a> / Support</p>
-
-    <h1>Support</h1>
-    <p>Need help with <strong>Road to Commit Softball</strong> or another RTC Foundry app? You're in the right place.</p>
-
-    <div class="contact-box">
-      <p><strong>Email:</strong> <a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a></p>
-      <p>We're a small studio. We aim to respond within 3 business days.</p>
+  <header class="top">
+    <div class="wrap">
+      <a class="studio" href="./"><img src="assets/app-icon.svg" alt="" width="36" height="36">RTC Foundry</a>
+      <nav aria-label="Site">
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
     </div>
+  </header>
 
-    <h2>Common questions</h2>
+  <div class="grass band">
+    <div class="wrap"><h1>Support</h1></div>
+  </div>
 
-    <h3>I started a new season by accident — can I get my old one back?</h3>
-    <p>Resetting a season is a destructive action and cannot be undone from inside the app. Your previous season's stats and history are not recoverable.</p>
+  <main>
+    <div class="wrap">
+      <div class="column">
+        <p>Help with Road to Commit Softball.</p>
 
-    <h3>The app crashed. What should I do?</h3>
-    <p>If you're a TestFlight beta tester, Apple automatically sends us anonymous crash reports — we'll see it. If you'd like to add context (what you were doing when it crashed, what you'd been doing in the prior few games), email <a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a> and we'll dig in.</p>
+        <div class="card">
+          <h2>Write to us</h2>
+          <p><a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a></p>
+          <p class="note">We are a small studio. We aim to answer within 3 business days.</p>
+        </div>
 
-    <h3>Can I play with friends?</h3>
-    <p>Not yet. Road to Commit Softball is single-player only at launch. Multiplayer is on the roadmap for a future update.</p>
+        <h2>Common questions</h2>
 
-    <h3>Will there be more sports?</h3>
-    <p>That's the plan. Softball is first; baseball is the natural next title. We'll announce future titles here when they're real.</p>
+        <h3>I started a new career by mistake</h3>
+        <p>"Reset career" and "Start new career" both ask you to confirm first. Once confirmed, the old career is erased from your device and cannot be brought back.</p>
 
-    <h3>I'd like to be a beta tester for future apps.</h3>
-    <p>Email us at <a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a> with the subject "Beta tester interest" and we'll add you to the list.</p>
+        <h3>The game crashed</h3>
+        <p>If you are a beta tester, Apple's TestFlight sends us a crash report. It helps to also tell us what you were doing when it happened: write to <a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a>.</p>
 
-    <h2>Reporting bugs</h2>
-    <p>When reporting a bug, the most useful details are:</p>
-    <p>(1) Your iPhone model and iOS version.<br>
-    (2) The version of the app (Settings → About).<br>
-    (3) What you were trying to do when it happened.<br>
-    (4) Whether you can reproduce it.</p>
+        <h3>Can I play with friends?</h3>
+        <p>Road to Commit Softball is a single-player game.</p>
 
-    <footer>
-      &copy; 2026 RTC Foundry. All rights reserved. &middot; <a href="/">Home</a> &middot; <a href="/privacy.html">Privacy</a>
-    </footer>
+        <h3>Will there be more sports?</h3>
+        <p>Softball comes first. Any other game will be announced here when it is real.</p>
+
+        <h3 id="beta">I want to be a beta tester</h3>
+        <p>Email <a href="mailto:support@rtcfoundry.com?subject=Beta%20tester%20interest">support@rtcfoundry.com</a> with the subject "Beta tester interest". Apple requires testers to be 13 or older. For a younger player, a parent should write to us and join on her behalf. See our <a href="privacy.html">privacy policy</a> for what we keep.</p>
+
+        <h2>Reporting a bug</h2>
+        <p>It helps to tell us:</p>
+        <ul>
+          <li>Your device and its software version.</li>
+          <li>The game's version, shown in Settings under the game's name.</li>
+          <li>What you were doing when it happened.</li>
+          <li>Whether it happens every time.</li>
+        </ul>
+      </div>
+    </div>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 RTC Foundry. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@rtcfoundry.com">support@rtcfoundry.com</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
